@@ -1,0 +1,129 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fde8f0;
+  font-family: 'Nunito', sans-serif;
+  color: #5c3d4a;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  font-family: 'Comfortaa', sans-serif;
+  color: #e8789a;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.progress-label {
+  color: #b08090;
+  margin-bottom: 6px;
+}
+
+progress {
+  width: 100%;
+  height: 12px;
+  border-radius: 99px;
+  border: none;
+  margin-bottom: 20px;
+  appearance: none;
+}
+
+progress::-webkit-progress-bar {
+  background: #f5ccd8;
+  border-radius: 99px;
+}
+
+progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #e8789a, #f4a7c0);
+  border-radius: 99px;
+}
+
+#question-box {
+  background: #fff5f8;
+  border: 2px solid #f5ccd8;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 4px 0 #f4a7c0;
+}
+
+h3 {
+  color: #e8789a;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+
+.answer-btn {
+  display: block;
+  width: 100%;
+  background: white;
+  border: 2px solid #f5ccd8;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  color: #5c3d4a;
+  text-align: left;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.answer-btn:hover:not(:disabled) {
+  border-color: #e8789a;
+}
+
+
+.answer-btn.correct {
+  background: #d4f7d4;
+  border-color: #5cb85c;
+  color: #2d6a2d;
+}
+
+.answer-btn.wrong {
+  background: #fdd;
+  border-color: #e55;
+  color: #8b1a1a;
+}
+
+button {
+  display: block;
+  width: 100%;
+  background: linear-gradient(135deg, #e8789a, #f4a7c0);
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  color: white;
+  font-family: 'Comfortaa', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #d4607e;
+  margin-top: 16px;
+}
+
+#result-screen {
+  background: #fff5f8;
+  border: 2px solid #f5ccd8;
+  border-radius: 24px;
+  padding: 40px 28px;
+  box-shadow: 0 4px 0 #f4a7c0;
+  text-align: center;
+}
+
+#cat {
+  font-size: 5rem;
+  margin-bottom: 16px;
+}
+
+#result-text {
+  color: #e8789a;
+  font-family: 'Comfortaa', sans-serif;
+  margin-bottom: 24px;
+}
